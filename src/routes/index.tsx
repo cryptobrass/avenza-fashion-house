@@ -74,7 +74,7 @@ function Index() {
               </a>
             ))}
           </div>
-          <h1 className="rise mt-6 text-center font-display text-3xl text-secondary drop-shadow-lg md:text-5xl" style={{ animationDelay: "900ms" }}>
+          <h1 className="sr-only">
             Avenza Fashion
           </h1>
         </div>
