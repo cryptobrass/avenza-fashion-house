@@ -1,46 +1,43 @@
-# Avenza Fashion House
+# WELCOME TO YOUR WEBSITE TEMPLATE!
 
-i want you to create a very creative looking site that will appeal to both men and women, the site is Avenza Fashion. the reference image will be the background image for the homepage and i will want the 8 buttons to appear on the upper part of the image with color buttons that will be very contrasting with the image that i give you
+Thank you for downloading this template from **Uncle T Media**.
 
-let the site and pages be in this format that aligns with this color theme
+Your website template is ready for customization!
 
-I will be happy to make all the images and cards appear into position from the bottom, let it be a one page website with all the links leading to the same page. Let all the names and address be USA based
+## WHAT NEXT?
 
-Menu	
+To get your website running:
 
-Home	
+1. Extract the ZIP file.
+2. Open the extracted project folder in Visual Studio Code.
+3. Open the terminal inside VS Code.
+4. Run `npm install`.
+5. Run `npm run dev`.
+6. Open the local address displayed in your terminal to view your website.
 
-New Arrivals	
+For additional setup instructions, open the README.md file included in this folder.
 
-Collections	
+## NEED HELP CUSTOMIZING YOUR WEBSITE?
 
-Women	
+Don't want to deal with the technical work?
 
-Men	
+**LET UNCLE T MEDIA DO IT FOR YOU!**
 
-The Journal	
+We can help you:
+- Replace the demo content with your business information.
+- Add your logo, images and branding.
+- Change colours, fonts and website sections.
+- Add or modify pages and features.
+- Prepare your website for deployment.
 
-About Avenza	
+**You Choose. We Create. Everyone Grows.**
 
-Contact	Enquiries and support
+Contact us for customization:
 
-This project was built with [Lovable](https://lovable.dev).
+**Website:** https://www.uncletmedia.com
 
-## Build with Lovable
+**Email:** info@uncletmedia.com
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/3b7785a6-4c88-42d7-9892-1e5c8bb0e90e).
+**Telegram:** @uncletmedia747
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+*Your website. Your identity. Professionally customized.*
