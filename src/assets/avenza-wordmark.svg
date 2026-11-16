@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="background" x1="120" y1="60" x2="1090" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#213A35"/>
+      <stop offset=".52" stop-color="#152A27"/>
+      <stop offset="1" stop-color="#101E1C"/>
+    </linearGradient>
+    <linearGradient id="silk" x1="140" y1="150" x2="1000" y2="780" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0D8B5" stop-opacity=".72"/>
+      <stop offset=".48" stop-color="#B98669" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#E9D1A9" stop-opacity=".08"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 540 -720 0 600 450)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D2AA82" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#D2AA82" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1200v900H0z"/>
+  <path fill="url(#glow)" d="M0 0h1200v900H0z"/>
+  <path d="M-120 704C154 648 210 193 501 79c173-68 308 13 413 136-183-83-327 31-400 196-99 223-224 439-634 400V704Z" fill="url(#silk)" opacity=".62"/>
+  <path d="M1250 120C1003 174 983 516 721 716c-156 119-334 123-515 34 225 28 348-105 412-256 98-230 221-430 632-409v35Z" fill="url(#silk)" opacity=".43"/>
+  <path d="M-35 732c248-61 319-384 516-537M1235 172c-227 87-289 358-500 509" stroke="#F0D8B5" stroke-opacity=".22" stroke-width="2"/>
+  <rect x="38" y="38" width="1124" height="824" rx="3" stroke="#EAD6B7" stroke-opacity=".32" stroke-width="2"/>
+  <text x="600" y="470" fill="#F4EBDD" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="400" letter-spacing="1" text-anchor="middle">Avenza Fashion</text>
+</svg>
