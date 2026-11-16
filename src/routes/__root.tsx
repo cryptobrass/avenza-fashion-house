@@ -12,7 +12,7 @@ import { useEffect, type ReactNode } from "react";
 
 import favicon from "@/assets/utm-favicon.png";
 import appCss from "../styles.css?url";
-import { reportUncleTMediaError } from "../lib/UncleTMedia-error-reporting";
+import { reportUncleTMediaError } from "../lib/lovable-error-reporting";
 
 function NotFoundComponent() {
   return (
